@@ -1,34 +1,54 @@
 # Starfall Protocol
 
-Starfall Protocol is an advanced browser-based arena shooter built with Angular and TypeScript.
+**[▶ Play it live](https://kyla-zeit.github.io/starfall-protocol/)** — no install needed. Keyboard and mouse required.
+
+Starfall Protocol is a browser-based arena shooter built with Angular 21 and TypeScript. Survive escalating waves, level up, and choose upgrades between fights.
 
 ## Features
-- keyboard movement with mouse aiming
-- click-to-fire combat
-- dash ability with cooldown
-- multiple enemy types: chasers, tanks, shooters, and boss waves
-- experience system with upgrade choices
-- pickups for XP, healing, shields, and instant dash recharge
-- particle effects, floating damage text, wave scaling, and local best score storage
+
+- Keyboard movement with mouse aiming
+- Click-to-fire combat
+- Dash ability with cooldown
+- Multiple enemy types: chasers, tanks, shooters, and boss waves
+- Experience system with upgrade choices
+- Pickups for XP, healing, shields, and instant dash recharge
+- Particle effects, floating damage text, wave scaling, and a best score saved in your browser (`localStorage`)
 
 ## Controls
-- Move: WASD or arrow keys
-- Aim: mouse
-- Fire: hold left click
-- Dash: Space
-- Pause: Escape
 
-## Setup
-Create a fresh Angular app, then replace its `src/` files with the contents of this kit.
+| Input | Action |
+| --- | --- |
+| `WASD` or arrow keys | Move |
+| Mouse | Aim |
+| Hold left click | Fire |
+| `Space` | Dash |
+| `Escape` | Pause |
 
-```bash
-ng new starfall-protocol
-```
+## Run locally
 
-Choose CSS and skip optional SSR/server features.
-
-Then copy the files in and run:
+This repository is a complete Angular project; you do not need to create a new app or copy files into one.
 
 ```bash
-ng serve
+git clone https://github.com/Kyla-Zeit/starfall-protocol.git
+cd starfall-protocol
+npm install
+npm start
 ```
+
+Then open the local URL Angular prints, normally `http://localhost:4200`.
+
+## Build
+
+```bash
+npm run build
+```
+
+The GitHub Pages deployment in `.github/workflows/deploy.yml` builds with the `/starfall-protocol/` base path and publishes `dist/starfall-protocol/browser`.
+
+## Scope
+
+A portfolio-scale, single-player browser game. It has no backend, accounts, multiplayer, or online leaderboard; the best score lives only in your browser. The nested `starfall-protocol/` folder is an older source kit kept for reference — the playable app is the project at the repository root.
+
+## Licence
+
+No licence file is included, so no licence to reuse this code is granted.
